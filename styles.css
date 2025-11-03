@@ -1,0 +1,60 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    background-color: #f8f8f8;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+#myBtnContainer {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.btn {
+    border: none;
+    outline: none;
+    padding: 10px 20px;
+    margin: 5px;
+    background-color: #ddd;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #bbb;
+}
+
+.btn.active {
+    background-color: #666;
+    color: white;
+}
+
+#container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+}
+
+.filterDiv {
+    background-color: white;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    width: 120px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.filterDiv.show {
+    display: block;
+}
+
+.filterDiv:not(.show) {
+    display: none;
+}
